@@ -1,3 +1,1 @@
-Hi i have created this file just to raise a merge conflict
-changed this line
-another line to check and keep ut unchanged 
+Hello from TEST
